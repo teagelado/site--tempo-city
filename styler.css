@@ -1,0 +1,107 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jersey 10", sans-serif;
+
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://loremflickr.com/1920/1080/mountain);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+.input-city{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 25px;
+    font-size: 20px;
+    background-color: #7c7c7c8e;
+    color: #ffffff;
+    width: calc(100% - 100px);
+
+}
+
+.button-pesquisa{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 90px;
+    background-color: #7c7c7c2b;
+    cursor: pointer;
+    float:right;
+
+}
+
+.imagen-button{
+    width: 25px;
+   
+
+}
+
+.big-box
+{
+    background-color: #000000b8;
+    padding: 50px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+
+}
+
+
+
+.box-medium{
+
+    margin-top: 30px;
+    
+}
+
+.city{
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 300;
+    margin-right: 40px;
+    display: flex;
+
+}
+
+.grau{
+    font-size: 20px;
+    color: #ffffff;
+    margin-top: 20px;
+    margin-right: 40px;
+    display: flex;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.box-min{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+
+}
+
+.text-tempo{
+    color: #ffffff;
+    margin-right: 40px;
+    display: flex;
+    text-transform: capitalize;
+
+}
+
+.umidade{
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+}
